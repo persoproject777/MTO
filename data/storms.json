@@ -1,1 +1,1 @@
-{"t":1796419576893,"f":[{"ev":"Tornado Warning","sev":"Extreme","cert":"Observed","urg":"Immediate","zone":"Early, GA; Miller, GA","d0":"2026-12-04T16:20:00-05:00","d1":"2026-12-04T16:45:00-05:00","on":true,"act":"CON","tor":"RADAR INDICATED","grele":"0.00","vent":"","dep":{"brg":230,"kt":16,"c":[31.13,-85]},"txt":"Tornado Warning issued December 4 at 4:20PM EST until December 4 at 4:45PM EST by NWS Tallahassee FL","g":{"type":"Polygon","coordinates":[[[-85.03,31.18],[-84.93,31.28],[-84.8,31.17],[-84.94,31.12],[-84.99,31.13],[-85.03,31.18]]]}}]}
+{"t":1796420552477,"f":[]}
