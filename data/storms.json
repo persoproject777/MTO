@@ -1,1 +1,1 @@
-{"t":1796642185276,"f":[]}
+{"t":1796644122826,"f":[{"ev":"Tornado Warning","sev":"Extreme","cert":"Observed","urg":"Immediate","zone":"Berrien, GA","d0":"2026-12-07T06:43:00-05:00","d1":"2026-12-07T07:30:00-05:00","on":true,"act":"NEW","tor":"RADAR INDICATED","grele":"0.00","vent":"","dep":{"brg":260,"kt":18,"c":[31.18,-83.27]},"txt":"Tornado Warning issued December 7 at 6:43AM EST until December 7 at 7:30AM EST by NWS Tallahassee FL","g":{"type":"Polygon","coordinates":[[[-83.3,31.16],[-83.3,31.2],[-83.09,31.25],[-83.07,31.17],[-83.3,31.16]]]}}]}
