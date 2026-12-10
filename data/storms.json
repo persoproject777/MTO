@@ -1,1 +1,1 @@
-{"t":1796894911752,"f":[{"ev":"Tornado Warning","sev":"Extreme","cert":"Observed","urg":"Immediate","zone":"Pasco, FL","d0":"2026-12-10T04:28:00-05:00","d1":"2026-12-10T05:00:00-05:00","on":true,"act":"NEW","tor":"RADAR INDICATED","grele":"0.00","vent":"","dep":{"brg":257,"kt":24,"c":[28.31,-82.65]},"txt":"Tornado Warning issued December 10 at 4:28AM EST until December 10 at 5:00AM EST by NWS Tampa Bay Ruskin FL","g":{"type":"Polygon","coordinates":[[[-82.68,28.28],[-82.71,28.32],[-82.44,28.43],[-82.38,28.29],[-82.68,28.28]]]}}]}
+{"t":1796896753178,"f":[]}
