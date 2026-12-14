@@ -1,1 +1,1 @@
-{"t":1797233638134,"f":[{"ev":"Tornado Warning","sev":"Extreme","cert":"Observed","urg":"Immediate","zone":"Dodge, GA","d0":"2026-12-14T02:33:00-05:00","d1":"2026-12-14T02:45:00-05:00","on":true,"act":"NEW","tor":"RADAR INDICATED","grele":"0.00","vent":"","dep":{"brg":188,"kt":32,"c":[32.14,-83.15]},"txt":"Tornado Warning issued December 14 at 2:33AM EST until December 14 at 2:45AM EST by NWS Peachtree City GA","g":{"type":"Polygon","coordinates":[[[-83.23,32.1],[-83.2,32.33],[-83.08,32.31],[-83.06,32.27],[-83.1,32.08],[-83.23,32.1]]]}}]}
+{"t":1797234715751,"f":[]}
