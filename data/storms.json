@@ -1,1 +1,1 @@
-{"t":1797234715751,"f":[]}
+{"t":1797236557255,"f":[{"ev":"Tornado Warning","sev":"Extreme","cert":"Observed","urg":"Immediate","zone":"Baker, FL","d0":"2026-12-14T03:21:00-05:00","d1":"2026-12-14T03:45:00-05:00","on":true,"act":"NEW","tor":"RADAR INDICATED","grele":"0.00","vent":"","dep":{"brg":210,"kt":26,"c":[30.43,-82.43]},"txt":"Tornado Warning issued December 14 at 3:21AM EST until December 14 at 3:45AM EST by NWS Jacksonville FL","g":{"type":"Polygon","coordinates":[[[-82.4,30.37],[-82.46,30.39],[-82.46,30.48],[-82.43,30.58],[-82.23,30.56],[-82.4,30.37]]]}}]}
