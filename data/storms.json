@@ -1,1 +1,1 @@
-{"t":1797306571730,"f":[{"ev":"Tornado Warning","sev":"Extreme","cert":"Observed","urg":"Immediate","zone":"Miami-Dade, FL","d0":"2026-12-14T22:41:00-05:00","d1":"2026-12-14T23:00:00-05:00","on":true,"act":"NEW","tor":"RADAR INDICATED","grele":"0.00","vent":"","dep":{"brg":229,"kt":24,"c":[25.83,-80.64]},"txt":"Tornado Warning issued December 14 at 10:41PM EST until December 14 at 11:00PM EST by NWS Miami FL","g":{"type":"Polygon","coordinates":[[[-80.68,25.77],[-80.72,25.81],[-80.6,25.93],[-80.51,25.86],[-80.68,25.77]]]}}]}
+{"t":1797307554451,"f":[]}
